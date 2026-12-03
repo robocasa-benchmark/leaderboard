@@ -1,4 +1,4 @@
-# RoboCasa Benchmark Leaderboard 🏆
+# RoboCasa Benchmark Leaderboard
 
 <p align="center"><img width="220" alt="RoboCasa365 Leaderboard" src="https://github.com/user-attachments/assets/732c0706-16b3-4152-820a-cb617d786059" /></p>
 
