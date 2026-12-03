@@ -16,6 +16,14 @@ There are two submission types, evaluated on the same tasks and splits and ranke
 
 To add your results, export a JSON file in the format for your submission type (below) and open a pull request that adds it to that type's submission folder. PRs are labeled `standard` or `agentic` automatically based on the folder. Please give us up to 10 days to evaluate your model upon submission. After verification, results will be displayed on our main [website](https://robocasa.ai/leaderboard.html).
 
+## Table of Contents
+- [Standard submissions](#standard-submissions)
+- [Agentic submissions](#agentic-submissions)
+- [Model icon](#model-icon)
+- [Questions](#questions)
+- [Citation](#citation)
+
+-------
 ## Standard submissions
 
 > [!NOTE]
@@ -123,3 +131,16 @@ To show a logo next to your model on the leaderboard, add a square image (256px 
 ## Questions
 
 If you have any questions about the benchmark or the submission process, reach out at [robocasa@googlegroups.com](mailto:robocasa@googlegroups.com).
+
+## Citation
+
+**RoboCasa365:**
+
+```bibtex
+@inproceedings{robocasa365,
+  title={RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots},
+  author={Soroush Nasiriany and Sepehr Nasiriany and Abhiram Maddukuri and Yuke Zhu},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026}
+}
+```
