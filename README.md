@@ -1,6 +1,6 @@
 # RoboCasa Benchmark Leaderboard 🏆
 
-<img width="1024" height="1024" alt="robocasa_leaderboard_icon" src="https://github.com/user-attachments/assets/732c0706-16b3-4152-820a-cb617d786059" />
+<p align="center"><img width="220" alt="RoboCasa365 Leaderboard" src="https://github.com/user-attachments/assets/732c0706-16b3-4152-820a-cb617d786059" /></p>
 
 
 This repository hosts the official RoboCasa365 leaderboard. It tracks multi-task policy learning performance on RoboCasa365 and is open to community submissions via pull requests.
