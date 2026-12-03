@@ -1,12 +1,12 @@
 {
-  "submitter": "EBKernel Cog-WM Team",
-  "model_type": "VLA",
+  "submitter": "Cog-WM Team",
+  "model_type": "WM",
   "base_policy": "Cog-WM LHMM (Xiaomi-Robotics-1-derived, one-epoch Human300 SFT; frozen)",
   "robocasa_version": "1.0.1",
   "code_url": "N/A",
   "commit_hash": "1f7abf6c7b919111b1b56dbab73a473d9be9d640",
   "checkpoint_url": "https://huggingface.co/dingli123/Cog-WM-LHMM/tree/54c6b3062791b645e98f3c3ab684766f46dcd80e",
-  "paper_link": "N/A",
+  "paper_link": "https://arxiv.org/abs/2612.04008v1",
   "open_source": "no",
   "training_config": {
     "batch_size": 512,

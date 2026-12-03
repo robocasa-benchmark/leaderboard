@@ -37,7 +37,7 @@
         },
         "model_type": {
             "type": "string",
-            "enum": ["VLA", "WAM", "VLA + WM", "Visuomotor", "Agent", "Other"]
+            "enum": ["VLA", "WAM", "WM", "VLA + WM", "Visuomotor", "Agent", "Other"]
         },
         "submitter": {
             "type": "string",
