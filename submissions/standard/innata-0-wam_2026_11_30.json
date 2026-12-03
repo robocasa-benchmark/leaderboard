@@ -1,0 +1,20 @@
+{
+  "model_name": "Innata-0-WAM (RoboCasa365)",
+  "submitter": "BAAI",
+  "model_type": "WAM",
+  "date": "2026-11-30",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 87.0,
+  "composite_seen_success": 62.9,
+  "composite_unseen_success": 29.8,
+  "code_url": "https://github.com/baai-eai/innata-framework-inference/tree/5ae796582e27555ca7e7183c3e22038516c08e65",
+  "commit_hash": "5ae796582e27555ca7e7183c3e22038516c08e65",
+  "checkpoint_url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd/tree/ed3e810adb637971b257a050b27f28a9f439eacc",
+  "paper_link": "https://arxiv.org/abs/2611.30254",
+  "open_source": "yes",
+  "training_config": {
+    "batch_size": 64,
+    "num_training_steps": 33000
+  },
+  "notes": "Standalone tri-tower world action model. RoboCasa-specific training used Human300 demonstrations with the original task instructions; no added plan, subtask annotations or recaptioned commands. Training used task-weighted sampling. At evaluation the same original command is used throughout each episode; no agent, planner or recovery tools. Inputs: three camera views (JPEG quality 95) and robot state. Step 33000 EMA, CFG 2, shift 5 for all tasks, 30 denoising steps, 16 actions predicted and executed per chunk. Training uses packed batches, not a fixed number of examples per optimizer step. Here batch_size=64 counts packed microbatches per global update in the final training segment (64 data-parallel ranks, one microbatch each), not individual demonstrations."
+}
