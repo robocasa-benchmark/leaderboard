@@ -1,11 +1,17 @@
-# RoboCasa Benchmark Leaderboard
+<h1 align="center">RoboCasa Benchmark Leaderboard</h1>
 
 <p align="center"><img width="220" alt="RoboCasa365 Leaderboard" src="https://github.com/user-attachments/assets/732c0706-16b3-4152-820a-cb617d786059" /></p>
 
 
 This repository hosts the official RoboCasa365 leaderboard. It tracks multi-task policy learning performance on RoboCasa365 and is open to community submissions via pull requests.
 
-We analyze multi-task learning through three RoboCasa365 splits — **Atomic-Seen**, **Composite-Seen**, and **Composite-Unseen** — and report average task success rate (in %) for each. This accounts for a total of 50 target tasks being evaluated. These evaluation splits and target datasets are explained in further detail in our [documentation](https://robocasa.ai/docs/build/html/datasets/datasets_overview.html).
+We evaluate multi-task learning on 50 target tasks across three RoboCasa365 splits, and report the average task success rate (in %) for each:
+
+- **Atomic-Seen** (18 tasks)
+- **Composite-Seen** (16 tasks)
+- **Composite-Unseen** (16 tasks)
+
+These evaluation splits and target datasets are explained in further detail in our [documentation](https://robocasa.ai/docs/build/html/datasets/datasets_overview.html).
 
 There are two submission types, evaluated on the same tasks and splits and ranked together on one [leaderboard](https://robocasa.ai/leaderboard.html):
 
