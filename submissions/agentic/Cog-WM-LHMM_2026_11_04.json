@@ -1,6 +1,6 @@
 {
   "submitter": "Cog-WM Team",
-  "model_type": "WM",
+  "model_type": "WAM",
   "base_policy": "Cog-WM LHMM (Xiaomi-Robotics-1-derived, one-epoch Human300 SFT; frozen)",
   "robocasa_version": "1.0.1",
   "code_url": "N/A",
