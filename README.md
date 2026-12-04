@@ -5,7 +5,7 @@
 
 This repository hosts the official RoboCasa365 leaderboard. It tracks multi-task policy learning performance on RoboCasa365 and is open to community submissions via pull requests.
 
-We evaluate multi-task learning on 50 target tasks across three RoboCasa365 splits, and report the average task success rate (in %) for each:
+We evaluate multi-task learning on 50 target tasks across three RoboCasa365 splits, and report the average task success rate for each:
 
 - **Atomic-Seen** (18 tasks)
 - **Composite-Seen** (16 tasks)
