@@ -1,0 +1,17 @@
+{
+  "model_name": "TermiAgent-RSI",
+  "submitter": "TermiTech X-Lab",
+  "model_type": "Agent",
+  "date": "2026-12-06",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 95.19,
+  "composite_seen_success": 86.88,
+  "composite_unseen_success": 87.08,
+  "base_policy": "None (no trained policy, no demonstration data). A closed-API language model (gpt-6.2-astra) writes Python against a robot API; segmentation by SAM 3 (facebook/sam3 on Hugging Face, unchanged weights).",
+  "code_url": "https://github.com/TermiTech-X-Lab/robocasa_GCWM_1.5_RSI",
+  "commit_hash": "3ed7ebc90845aba91e3407d4e610c13df0ec93f7",
+  "checkpoint_url": "N/A",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "TermiAgent-RSI is an LLM agent whose task memory is built by recursive self-improvement (RSI): the agent practises on development seeds, a language model rewrites one short note per task from the resulting episodes, and the next round of practice starts from the rewritten notes. Cross-episode memory: these notes, one fixed note for each of the 50 tasks, written by language models from the agent's own episodes on development seeds 0-19 and the simulator's success checks on them; they are frozen before evaluation and nothing is written during evaluation. Results are author-run, pending official verification: RoboCasa 1.0.1, the 50 target tasks in pretraining kitchens (pretrain50 split), test seeds 20-49, 30 episodes per task (1,500 episodes, each run once). Planner: OpenAI gpt-6.2-astra, closed API (Responses API, reasoning effort xhigh). No trained policy. The agent observes camera images, proprioception and the results of its robot calls; no privileged simulator state and no ground-truth success signal during episodes. An episode ends when RoboCasa's success check holds or at the official horizon, and the model receives no request after that. Limits per episode: the official horizon, 60 model replies for atomic tasks and 150 for composite tasks (the reply right after an interruption is not counted, up to 20 times), and 2 hours. The agent loop, prompts and memory are our own; the low-level execution layer (simulator wrapper, robot API, sandbox, perception service) is HexaShell (Apache-2.0), used unmodified. Paper: on arXiv by 2026-12-14, the link will replace N/A in paper_link then. Code: private repository; read access is granted for verification."
+}
