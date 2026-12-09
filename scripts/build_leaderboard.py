@@ -114,7 +114,8 @@ def _merge_existing_fields(
     preserve_existing_keys = {"name", "short_name", "color"}
 
     for key, value in existing.items():
-        if key == "family":
+        # type comes from the submission folder, never from a stale site row.
+        if key in ("family", "type"):
             continue
         if key not in merged:
             merged[key] = value
