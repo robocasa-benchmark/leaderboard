@@ -1,0 +1,20 @@
+{
+  "model_name": "HWM-0",
+  "submitter": "Horizon Robotics World Model Team",
+  "model_type": "WAM",
+  "date": "2026-12-09",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 84.9,
+  "composite_seen_success": 59.63,
+  "composite_unseen_success": 45.125,
+  "code_url": "https://github.com/HorizonRobotics/HWM/tree/hwm-robocasa365",
+  "commit_hash": "ed2e126c0a2e99ae3f5c680e3ecf5c54144cf122",
+  "checkpoint_url": "https://huggingface.co/HorizonRobotics/HWM-0-Robocasa365/tree/1bc20c2aa2db7be83487c013f168378f20278282",
+  "paper_link": "https://horizonrobotics.github.io/HWM/",
+  "open_source": "yes",
+  "training_config": {
+    "batch_size": 1024,
+    "num_training_steps": 30000
+  },
+  "notes": "HWM-0 jointly predicts future visual latents and robot actions from the task instruction, multi-view RGB observations, and robot state. The reported scores are from 50 episodes per task across the 50-task RoboCasa365 benchmark. The submitted checkpoint follows the RoboCasa365 Standard track's training-data requirements."
+}
