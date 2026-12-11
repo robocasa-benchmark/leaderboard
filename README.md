@@ -30,6 +30,10 @@ To add your results, export a JSON file in the format for your submission type (
 - [Citation](#citation)
 
 -------
+
+> [!WARNING]
+> We reserve the right to modify or remove any submission if we later find that it did not follow the training or evaluation protocol.
+
 ## Standard submissions
 
 > [!NOTE]
@@ -41,7 +45,8 @@ To add your results, export a JSON file in the format for your submission type (
 2. **Novelty in the model or the data.** A new architecture qualifies, and so does an established architecture trained on a new pretraining dataset or data mixture. Side outputs the policy never uses at test time do not count as the novelty.
 3. **Show a real improvement.** If you build on someone else's base model, demonstrate a measurable success-rate gain from your contribution. A delta within noise of the base is the same model.
 4. **Attribute your base.** If your submission wraps or extends another team's checkpoint, say so clearly: which parts are frozen, which you trained, and how much data you used.
-5. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
+5. **Training data.** The only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. Do not add [subtask annotations](https://robocasa.ai/docs/build/html/use_cases/subtask_annotations.html) or finetune on any other RoboCasa data beyond it, so every submission is compared on equal data.
+6. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
 
 ### Submission template
 
@@ -86,9 +91,10 @@ Agentic submissions go in `submissions/agentic/`. Please start the PR title with
 
 1. **Novelty.** Either a new model or a novel agentic harness framework. Using an existing model with an existing coding agent for basic steering does not qualify.
 2. **Base policy.** Name, HF repo and commit, and license. No weight edits.
-3. **Scope.** Policy observations only (no privileged simulator state). No ground-truth success signal during an episode. Cross-episode memory must be disclosed.
-4. **Reproducibility.** Public repo, pinned dependencies, and one-prompt setup. For closed-API planners: provider, model ID, settings, and a test key with enough quota for one full eval. For closed-source code or checkpoints, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
-5. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
+3. **Training data.** Same rule as standard submissions: the only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. This applies to every trained component, including the base policy, planner, and any other learned modules.
+4. **Scope.** Policy observations only (no privileged simulator state). No ground-truth success signal during an episode. Cross-episode memory must be disclosed.
+5. **Reproducibility.** Public repo, pinned dependencies, and one-prompt setup. For closed-API planners: provider, model ID, settings, and a test key with enough quota for one full eval. For closed-source code or checkpoints, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
+6. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
 
 ### Submission template
 
