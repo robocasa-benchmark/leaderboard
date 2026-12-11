@@ -42,11 +42,10 @@ To add your results, export a JSON file in the format for your submission type (
 ### Submission requirements
 
 1. **Novel model.** A submission must be a distinct model: a new architecture, training recipe, or data approach. A short fine-tune, LoRA adapter, or minor post-training run on an existing entry is not a new submission.
-2. **Novelty in the model or the data.** A new architecture qualifies, and so does an established architecture trained on a new pretraining dataset or data mixture. Side outputs the policy never uses at test time do not count as the novelty.
-3. **Show a real improvement.** If you build on someone else's base model, demonstrate a measurable success-rate gain from your contribution. A delta within noise of the base is the same model.
-4. **Attribute your base.** If your submission wraps or extends another team's checkpoint, say so clearly: which parts are frozen, which you trained, and how much data you used.
-5. **Training data.** The only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. Do not add [subtask annotations](https://robocasa.ai/docs/build/html/use_cases/subtask_annotations.html) or finetune on any other RoboCasa data beyond it, so every submission is compared on equal data.
-6. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
+2. **Novelty in the model or the data.** A new architecture qualifies, and so does an established architecture trained on a new pretraining dataset or data mixture (non RoboCasa data). Side outputs the policy never uses at test time do not count as the novelty.
+3. **Attribute your base.** If your submission wraps or extends another team's checkpoint, say so clearly: which parts are frozen, which you trained, and how much data you used.
+4. **Training data.** The only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. Do not add [subtask annotations](https://robocasa.ai/docs/build/html/use_cases/subtask_annotations.html) or finetune on any other RoboCasa data beyond it, so every submission is compared on equal data.
+5. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
 
 ### Submission template
 
