@@ -90,11 +90,10 @@ Agentic submissions go in `submissions/agentic/`. Please start the PR title with
 ### Submission requirements
 
 1. **Novelty.** Either a new model or a novel agentic harness framework. Using an existing model with an existing coding agent for basic steering does not qualify.
-2. **Base policy.** Name, HF repo and commit, and license. No weight edits.
-3. **Training data.** Same rule as standard submissions: the only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. This applies to every trained component, including the base policy, planner, and any other learned modules.
-4. **Scope.** Policy observations only (no privileged simulator state). No ground-truth success signal during an episode. Cross-episode memory must be disclosed.
-5. **Reproducibility.** Public repo, pinned dependencies, and one-prompt setup. For closed-API planners: provider, model ID, settings, and a test key with enough quota for one full eval. For closed-source code or checkpoints, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
-6. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
+2. **Training data.** Same rule as standard submissions: the only RoboCasa data allowed is the `pretrain_human300` dataset, used unaltered. This applies to every trained component, including the base policy, planner, and any other learned modules.
+3. **Scope.** Policy observations only (no privileged simulator state). No ground-truth success signal during an episode. Cross-episode memory must be disclosed.
+4. **Reproducibility.** Public repo, pinned dependencies, and one-prompt setup. For closed-API planners: provider, model ID, settings, and a test key with enough quota for one full eval. For closed-source code or checkpoints, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
+5. **Paper.** An arXiv link is required so others can see your methodology and how the results were obtained.
 
 ### Submission template
 
