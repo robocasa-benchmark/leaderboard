@@ -7,11 +7,11 @@
   "atomic_seen_success": 65.4,
   "composite_seen_success": 13.5,
   "composite_unseen_success": 6.0,
-  "code_url": "N/A",
-  "commit_hash": "N/A",
-  "checkpoint_url": "N/A",
+  "code_url": "https://github.com/robocasa-benchmark/GR00T-N1.7",
+  "commit_hash": "ab19d1c00332c894239afdb27128740a816f3940",
+  "checkpoint_url": "https://huggingface.co/sepnasiriany/gr00t-n1.7-robocasa365-pretrain-human300",
   "paper_link": "https://arxiv.org/abs/2503.14734",
-  "open_source": "no",
+  "open_source": "yes",
   "training_config": {
     "batch_size": 512,
     "num_training_steps": 60000
