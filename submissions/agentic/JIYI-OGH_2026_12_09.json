@@ -1,0 +1,17 @@
+ {
+    "model_name": "JIYI-OGH",
+    "submitter": "ZIONEER Robotics CO., LTD",
+    "model_type": "VLA",
+    "date": "2026-12-09",
+    "robocasa_version": "1.0.1",
+    "atomic_seen_success": 90.37,
+    "composite_seen_success": 83.96,
+    "composite_unseen_success": 81.88,
+    "base_policy": "Xiaomi-Robotics-1-RoboCasa365 (XR1)",
+    "code_url": "https://github.com/Donnyxhc/Observation-Guided-Hybrid",
+    "commit_hash": "cbd5c9255c959eaf6a5d76d0f9ee34f2e204931d",
+    "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365/tree/3a6d0293bfa90759d34a7fc48c2c62413cd7bcf4",
+    "paper_link": "https://arxiv.org/abs/2612.12633",
+    "open_source": "yes",
+    "notes": "HexaShell-based agentic harness coordinating geometric primitives and a frozen XR1 VLA through observation-guided handoffs, a visual Monitor, within-episode position memory, and adapted task skills. Base policy: XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365, HF revision 3a6d0293bfa90759d34a7fc48c2c62413cd7bcf4, Apache-2.0; no weight edits or additional policy training. Planner access provider/relay: Wangsu (https://www.wangsu.com/); recorded API model ID: gpt-6-astra, Responses API, reasoning_effort=xhigh, max_output_tokens=8192, streaming enabled. Visual Monitor uses the same service/model alias; its configured default reasoning effort is medium. Position memory resets for each episode; prepared task-specific skill notes are reused across episodes, including composite-unseen tasks, so this is not a zero-shot evaluation. Reported scores are the paper's designated skills-enabled Monitor cohort: 50 tasks, 30 retained episodes per task, seeds 20-49, pretrain scenes and locally seeded resets; overall 1284/1500 (85.60%). The paper discloses infrastructure-error replacements and resume variants; these are retained-record author-run results, not yet officially verified. Runtime grasp/place decisions use visual evidence and proprioception rather than simulator contact truth; full-task success is evaluator-only terminal scoring, not feedback for subsequent policy decisions. The code commit identifies the exported harness snapshot. " 
+  }
