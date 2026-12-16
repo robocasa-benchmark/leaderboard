@@ -1,0 +1,17 @@
+{
+  "model_name": "TreeHarness",
+  "submitter": "Xiaomi",
+  "model_type": "WAM",
+  "date": "2026-12-16",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 94.4,
+  "composite_seen_success": 76.3,
+  "composite_unseen_success": 53.8,
+  "base_policy": "Awomo-0.5I (frozen, pretrain_human300 SFT)",
+  "code_url": "N/A",
+  "commit_hash": "553044892fd359426a0080fd8889a3c499005c99",
+  "checkpoint_url": "https://huggingface.co/Auwomo/Awomo-0.5I-RoboCasa365",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Author-run results, pending official verification. TreeHarness pairs frozen Awomo-0.5I (CC BY-NC 4.0) with a self-hosted OpenAI-compatible Qwen3.8-Flash-Next-FP8 planner, camera-only VLM step verification, SAM3/VLX-Seek camera-derived 3D grounding, and analytic action candidates in a single continuous no-restore episode (no state checkpoint restore, no cross-episode memory). Environment success (_check_success / _reported_success) is checked only to terminate solved episodes and guard terminal checks; no simulator object poses or native predicates are used in target mode. Private repository review access will be granted to @Abhiram824; preprint link pending."
+}
