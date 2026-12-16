@@ -1,0 +1,17 @@
+{
+  "model_name": "TermiAgent-WAM",
+  "submitter": "Termitech X-Lab",
+  "model_type": "WAM",
+  "date": "2026-12-16",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 86.0,
+  "composite_seen_success": 55.0,
+  "composite_unseen_success": 43.5,
+  "base_policy": "AwoMo-0.5I-RoboCasa365",
+  "code_url": "https://github.com/TermiTech-X-Lab/TermiAgent-WAM",
+  "commit_hash": "5ffa01cf312b93aacd28ee614e5fcc13597ccaaa",
+  "checkpoint_url": "https://huggingface.co/Auwomo/Awomo-0.5I-RoboCasa365",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Frozen AwoMo-0.5I-RoboCasa365 weights (CC BY-NC 4.0), inference code under Apache-2.0. A local rule-based planner combines the full instruction with the current subgoal and preserves visual history within each episode. Nonfinal nodes have a 240-step budget. No closed API, additional training or cross-episode memory. Manuscript submission to arXiv is planned for December 20, 2026."
+}
