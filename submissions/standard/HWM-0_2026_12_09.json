@@ -10,7 +10,7 @@
   "code_url": "https://github.com/HorizonRobotics/HWM/tree/hwm-robocasa365",
   "commit_hash": "ed2e126c0a2e99ae3f5c680e3ecf5c54144cf122",
   "checkpoint_url": "https://huggingface.co/HorizonRobotics/HWM-0-Robocasa365/tree/1bc20c2aa2db7be83487c013f168378f20278282",
-  "paper_link": "https://horizonrobotics.github.io/HWM/",
+  "paper_link": "https://arxiv.org/pdf/2612.24933",
   "open_source": "yes",
   "training_config": {
     "batch_size": 1024,
