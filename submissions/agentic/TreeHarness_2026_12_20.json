@@ -1,0 +1,17 @@
+{
+  "model_name": "TreeHarness",
+  "submitter": "Xiaomi",
+  "model_type": "VLA",
+  "date": "2026-12-20",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 81.1,
+  "composite_seen_success": 60.0,
+  "composite_unseen_success": 23.8,
+  "base_policy": "Xiaomi-Robotics-1 (frozen)",
+  "code_url": "N/A",
+  "commit_hash": "8c621a75d22612dc1a5dcdfca28fc7f8b53fab51",
+  "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Author-run Xiaomi-Robotics-1 VLA results under the production release configuration. Report commit: 8c621a75d22612dc1a5dcdfca28fc7f8b53fab51 (private repository https://github.com/JfanLiu/TreeHarness, branch xiaomi-vla-probe1); production release mirror commit 0b633dab0d4c1de059266dfaf36571186617303a. The frozen VLA is Apache-2.0; planner is self-hosted OpenAI-compatible Qwen3.8-Flash-Next-FP8 (qwen38-local). The evaluated agent uses a continuous no-restore episode, camera observations, visual double confirmation, and evaluator-side terminal-success probing used for termination; no cross-episode memory. Private review access will be granted to @Abhiram824 and @Abhi03. Paper/preprint link is pending."
+}
