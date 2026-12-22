@@ -10,7 +10,7 @@
   "base_policy": "N/A",
   "code_url": "https://github.com/lin-zy23/EmbodiMind",
   "commit_hash": "25731008073b044c4e526416f1d25c9e5ce4bf5b",
-  "paper_link": "https://www.alphaxiv.org/abs/2612.embodied-dense-learning",
+  "paper_link": "https://arxiv.org/abs/2612.33875",
   "open_source": "no",
   "notes": "OpenAI gpt-6.3-astra with max reasoning effort via Codex CLI 0.177.3. No dynamic cross-episode memory. Development was restricted to seen tasks in pretrain_human300. Local evaluation covers 2,500 scored episodes across 50 tasks with seeds 0–49."
 }
