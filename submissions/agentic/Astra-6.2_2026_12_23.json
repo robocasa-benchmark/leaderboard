@@ -1,0 +1,19 @@
+{
+  "model_name": "Astra 6.2",
+  "submitter": "RoboCasa Team",
+  "model_type": "Agent",
+  "date": "2026-12-23",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 60.3,
+  "composite_seen_success": 55.5,
+  "composite_unseen_success": 61.1,
+  "base_policy": "N/A",
+  "agent_model": "GPT-6.2-Astra",
+  "agent_effort": "high",
+  "code_url": "N/A",
+  "commit_hash": "N/A",
+  "checkpoint_url": "N/A",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Agent-only entry evaluated by the RoboCasa team. Closed source for now."
+}

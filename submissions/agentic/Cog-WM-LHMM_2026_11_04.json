@@ -2,6 +2,8 @@
   "submitter": "Cog-WM Team",
   "model_type": "WAM",
   "base_policy": "Cog-WM LHMM (Xiaomi-Robotics-1-derived, one-epoch Human300 SFT; frozen)",
+  "agent_model": "GPT-6-Astra",
+  "agent_effort": "medium",
   "robocasa_version": "1.0.1",
   "code_url": "N/A",
   "commit_hash": "1f7abf6c7b919111b1b56dbab73a473d9be9d640",

@@ -150,6 +150,8 @@ def render_submission_fields(
     else:
         _append_field(lines, "Submitter", submitter)
     _append_field(lines, "Model type", data.get("model_type"))
+    _append_field(lines, "Agent model", data.get("agent_model"))
+    _append_field(lines, "Agent effort", data.get("agent_effort"))
     if not _is_na(data.get("date")):
         _append_field(lines, "Date evaluated", _fmt_date_mmddyyyy(data.get("date")))
     _append_field(lines, "RoboCasa version", data.get("robocasa_version"))

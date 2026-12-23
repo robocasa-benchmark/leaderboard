@@ -3,6 +3,8 @@
 - Model name: Cog-WM LHMM
 - Submitter: Cog-WM Team
 - Model type: WAM
+- Agent model: GPT-6-Astra
+- Agent effort: medium
 - Date evaluated: 11/04/2026
 - RoboCasa version: 1.0.1
 - Atomic-Seen success: 87.3

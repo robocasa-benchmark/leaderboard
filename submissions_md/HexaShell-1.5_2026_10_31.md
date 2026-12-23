@@ -3,6 +3,8 @@
 - Model name: HexaShell
 - Submitter: HexaFuture
 - Model type: Agent
+- Agent model: GPT-6.2-Astra
+- Agent effort: xhigh
 - Date evaluated: 10/31/2026
 - RoboCasa version: 1.0.1
 - Atomic-Seen success: 84.4

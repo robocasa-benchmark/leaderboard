@@ -173,6 +173,10 @@ def _policy_row(data: dict, rank: int) -> dict:
         row["type"] = "agentic"
         model_type = data.get("model_type")
         row["model_type"] = f"Agent + {model_type}" if model_type and model_type not in ("Agent", "Other") else "Agent"
+        # The model driving the agent (e.g. the planner LLM) and its reasoning effort.
+        for src, dst in (("agent_model", "agent"), ("agent_effort", "agent_effort")):
+            if _real_value(data.get(src)):
+                row[dst] = data[src]
     if submitter:
         row["submitter"] = submitter
     if data.get("submitter_url"):

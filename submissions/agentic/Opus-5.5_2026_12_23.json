@@ -1,0 +1,19 @@
+{
+  "model_name": "Opus 5.5",
+  "submitter": "RoboCasa Team",
+  "model_type": "Agent",
+  "date": "2026-12-23",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 33.9,
+  "composite_seen_success": 25.3,
+  "composite_unseen_success": 24.1,
+  "base_policy": "N/A",
+  "agent_model": "Claude Opus 5.5",
+  "agent_effort": "high",
+  "code_url": "N/A",
+  "commit_hash": "N/A",
+  "checkpoint_url": "N/A",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Agent-only entry evaluated by the RoboCasa team. Closed source for now."
+}
