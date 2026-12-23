@@ -1,0 +1,21 @@
+{
+  "model_name": "AlphaBrain2.0",
+  "submitter": "AI² Robotics XLab",
+  "model_type": "VLA",
+  "date": "2026-12-22",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 82.48,
+  "composite_seen_success": 61.33,
+  "composite_unseen_success": 47.96,
+  "code_url": "https://github.com/AlphaBrainGroup/AlphaBrain2_0_RoboCasa365",
+  "commit_hash": "925163a31b08cadc2692628ab86baef5ce3478c0",
+  "checkpoint_url": "https://huggingface.co/AlphaBrain2/AlphaBrain2_0_RoboCasa365",
+  "paper_link": "N/A",
+  "open_source": "yes",
+  "wandb": "N/A",
+  "training_config": {
+    "batch_size": 768,
+    "num_training_steps": 80000
+  },
+  "notes": "AlphaBrain2.0 (AI² Robotics XLab) is a Vision-Language-Action (VLA) policy pairing a Qwen3-VL-4B backbone with a 16-layer flow-matching DiT action expert. Evaluated on RoboCasa365 v1.0.1 (50 tasks, split=pretrain, 30 trials/task, 5-seed mean) using 3 cameras (left/right/wrist), sparse12 visual history with initial frame (relative steps [-6,-4,-2,0]), multi-scale paired video [256, 384] bicubic, action_horizon=50, execution_steps=15, and denoising_steps=10. 5-seed mean overall success rate is 64.67% (Atomic-Seen 82.48%, Composite-Seen 61.33%, Composite-Unseen 47.96%). Code and model weights are open-source."
+}
