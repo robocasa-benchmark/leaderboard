@@ -1,0 +1,17 @@
+{
+  "model_name": "TreeHarness (DeepSeek-V4.1-Flash + frozen Xiaomi-Robotics-1)",
+  "submitter": "Xiaomi",
+  "model_type": "VLA",
+  "date": "2026-12-23",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 84.3,
+  "composite_seen_success": 62.8,
+  "composite_unseen_success": 37.8,
+  "base_policy": "Xiaomi-Robotics-1 (frozen)",
+  "code_url": "https://github.com/JfanLiu/TreeHarness",
+  "commit_hash": "00b2cd9c3aff690ac61f5a78eba1da51c872c477",
+  "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365",
+  "paper_link": "https://arxiv.org/abs/2612.34417",
+  "open_source": "no",
+  "notes": "Official RoboCasa365 target50 pretrain protocol: 50 tasks x 50 seeds = 2,500 cells (1,563/2,500 = 62.52% overall; 3-split equal-weight avg 61.61%: atomic_seen 759/900 = 84.33%, composite_seen 502/800 = 62.75%, composite_unseen 302/800 = 37.75%; official seed formula; author-run, pending official verification). Includes an identical-config standalone retry of 2 transient Errno 98 socket-bind boot errors from the main run (1,562/2,500 -> 1,563/2,500; 2,500/2,500 completed, 0 runtime exceptions). Planner: DeepSeek (deepseek-v4.1-flash-1214, OpenAI-compatible API). Base policy: frozen Xiaomi-Robotics-1-RoboCasa365 (Apache-2.0, unmodified weights). Architecture: 4-level hierarchical task-action decomposition tree (Task -> Subtask -> Manipulation -> Step), 3-view SAM3 RGB-D SceneTable (agentview_left, agentview_right, wrist metric depth + intrinsics + dynamic extrinsic_cam2world; 7.1 mm median triangulation error), dispatch-time EvidenceAdmission, closed-loop proprioceptive return-to-start base recovery, and independent-seed multi-shot resampling. Compliance: strict single continuous no-restore episode (restore_calls=0), zero cross-episode memory, zero kitchen/object hardcoding, zero privileged simulator reads (world_map=0, decision_score_reads=0), native environment termination only (NATIVE_TERMINAL_ONLY=1), HORIZON_SCALE=2.0 (within official task_horizon.py support). Private review repo: https://github.com/JfanLiu/TreeHarness (branch v28.25i-rua4l-2500, commit 00b2cd9c3aff690ac61f5a78eba1da51c872c477); review access granted to @Abhiram824 and @Abhi03; evaluation API key sent privately to robocasa@googlegroups.com."
+}
