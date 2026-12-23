@@ -15,5 +15,5 @@
   "checkpoint_url": "N/A",
   "paper_link": "N/A",
   "open_source": "no",
-  "notes": "Agent-only entry evaluated by the RoboCasa team. Closed source for now."
+  "notes": "Agent-only entry evaluated by the RoboCasa team. Ran 20 episodes per task."
 }
