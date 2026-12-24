@@ -2,6 +2,6 @@ agentic:
   - changed-files:
       - any-glob-to-any-file: "submissions/agentic/**"
 
-standard:
+non_agentic:
   - changed-files:
-      - any-glob-to-any-file: "submissions/standard/**"
+      - any-glob-to-any-file: "submissions/non_agentic/**"

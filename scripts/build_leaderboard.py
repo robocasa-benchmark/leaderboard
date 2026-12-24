@@ -1,5 +1,5 @@
 """
-Aggregate submissions/standard/*.json and submissions/agentic/*.json into Jekyll data for robocasa-web (leaderboard.html).
+Aggregate submissions/non_agentic/*.json and submissions/agentic/*.json into Jekyll data for robocasa-web (leaderboard.html).
 
 By default, if ../robocasa-web exists (sibling of this repo), writes:
   robocasa-web/_data/robocasa365_leaderboard.yml
@@ -332,7 +332,7 @@ def main() -> None:
     rows: list[dict] = []
 
     # Both submission types are ranked together on one leaderboard.
-    for submission_type in ("standard", "agentic"):
+    for submission_type in ("non_agentic", "agentic"):
         for file_path in sorted((repo_root / "submissions" / submission_type).glob("*.json")):
             data = json.loads(file_path.read_text(encoding="utf-8"))
             data["_submission_filename"] = file_path.name
