@@ -7,9 +7,9 @@
 - Agent effort: xhigh
 - Date evaluated: 12/15/2026
 - RoboCasa version: 1.0.1
-- Atomic-Seen success: 94.26
-- Composite-Seen success: 91.88
-- Composite-Unseen success: 93.33
+- Atomic-Seen success: 94.3
+- Composite-Seen success: 91.9
+- Composite-Unseen success: 93.3
 - Commit hash: fdbbbf84464b74f509102e5a364790ad1867292f
 - Open Source: no
 - PR: [https://github.com/robocasa-benchmark/leaderboard/pull/50](https://github.com/robocasa-benchmark/leaderboard/pull/50)
