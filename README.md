@@ -17,7 +17,7 @@ There are two submission types, evaluated on the same tasks and splits and ranke
 
 | Submission | What it ranks | Submission folder |
 |---|---|---|
-| **Non agentic** | Policies you train | `submissions/non_agentic/` |
+| **Non&nbsp;agentic** | Policies you train | `submissions/non_agentic/` |
 | **Agentic** | A new model or a novel agentic harness built around a base policy | `submissions/agentic/` |
 
 To add your results, export a JSON file in the format for your submission type (below) and open a pull request that adds it to that type's submission folder. PRs are labeled `non_agentic` or `agentic` automatically based on the folder. Please give us up to 10 days to evaluate your model upon submission. After verification, results will be displayed on our main [website](https://robocasa.ai/leaderboard.html).
