@@ -17,13 +17,13 @@ There are two submission types, evaluated on the same tasks and splits and ranke
 
 | Submission | What it ranks | Submission folder |
 |---|---|---|
-| **Non&nbsp;agentic** | Policies you train | `submissions/non_agentic/` |
+| **Non&#8209;agentic** | Policies you train | `submissions/non_agentic/` |
 | **Agentic** | A new model or a novel agentic harness built around a base policy | `submissions/agentic/` |
 
 To add your results, export a JSON file in the format for your submission type (below) and open a pull request that adds it to that type's submission folder. PRs are labeled `non_agentic` or `agentic` automatically based on the folder. Please give us up to 10 days to evaluate your model upon submission. After verification, results will be displayed on our main [website](https://robocasa.ai/leaderboard.html).
 
 ## Table of Contents
-- [Non agentic submissions](#non-agentic-submissions)
+- [Non-agentic submissions](#non-agentic-submissions)
 - [Agentic submissions](#agentic-submissions)
 - [Model icon](#model-icon)
 - [Questions](#questions)
@@ -34,7 +34,7 @@ To add your results, export a JSON file in the format for your submission type (
 > [!WARNING]
 > We reserve the right to modify or remove any submission if we later find that it did not follow the training or evaluation protocol.
 
-## Non agentic submissions
+## Non-agentic submissions
 
 > [!NOTE]
 > For models that cannot be released open-source (`"open_source": "no"`), you must grant the RoboCasa team private access to your model checkpoint and evaluation code so we can verify results on our benchmark. You can give private access to your model checkpoint on Hugging Face and evaluation code on GitHub by granting access to @sepnasiriany. We will only accept closed source models for legitimate proprietary reasons and we expect your model to eventually be open sourced.
@@ -90,7 +90,7 @@ Agentic submissions go in `submissions/agentic/`. Please start the PR title with
 
 1. **Novelty:** Either a new model or a novel agentic harness framework. Using an existing model with an existing coding agent for basic steering does not qualify.
 2. **Best agent-only:** An agent-only submission must beat the highest Overall score among listed agent-only entries that use the same agent model (e.g. a new GPT-6.2-Astra entry must beat the best listed GPT-6.2-Astra entry). This does not apply to hybrid entries.
-3. **Training data:** For hybrid submissions, unaltered `pretrain_human300` is the only RoboCasa data the low-level policy may train on (the same rule as non agentic submissions). This applies to every trained component, including the base policy, planner, and any other learned modules. The agent may practice in the simulator on the seen tasks in `pretrain_human300`, but it cannot use target data, and nothing may be developed on or written specifically for the 16 composite unseen tasks.
+3. **Training data:** For hybrid submissions, unaltered `pretrain_human300` is the only RoboCasa data the low-level policy may train on (the same rule as non-agentic submissions). This applies to every trained component, including the base policy, planner, and any other learned modules. The agent may practice in the simulator on the seen tasks in `pretrain_human300`, but it cannot use target data, and nothing may be developed on or written specifically for the 16 composite unseen tasks.
 4. **Scope:** The agent may use only the observations a policy gets, with no privileged simulator state and no ground-truth success signal during an episode. Any memory carried across episodes must be disclosed.
 5. **Reproducibility:** Share the harness and evaluation repo, with pinned dependencies and a one-prompt setup. If the planner uses a closed API, give us the provider, model ID, settings, and a test key with enough quota for one full eval. If the code or checkpoints are closed source, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
 6. **Paper:** An arXiv link is required so others can see your methodology and how the results were obtained.
@@ -128,7 +128,7 @@ Each submission is a single JSON file added to `submissions/agentic/` with this 
 > [!NOTE]
 > `checkpoint_url` is required when `"open_source": "yes"`. `training_config` is optional; include it if you trained or finetuned a model.
 > `agent_model` and `agent_effort` are shown in the Agent column of the website. Leave them out if no such model is used.
-> `model_type` describes the base policy, using the same options as non agentic submissions, or `Agent` when there is no trained base policy. The website shows agentic entries as `Agent + <model_type>`, or just `Agent`.
+> `model_type` describes the base policy, using the same options as non-agentic submissions, or `Agent` when there is no trained base policy. The website shows agentic entries as `Agent + <model_type>`, or just `Agent`.
 
 ### Private information
 
