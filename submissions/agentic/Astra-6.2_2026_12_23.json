@@ -10,10 +10,10 @@
   "base_policy": "N/A",
   "agent_model": "GPT-6.2-Astra",
   "agent_effort": "high",
-  "code_url": "N/A",
+  "code_url": "https://github.com/robocasa/robocasa/tree/agent-eval",
   "commit_hash": "N/A",
   "checkpoint_url": "N/A",
   "paper_link": "N/A",
-  "open_source": "no",
+  "open_source": "yes",
   "notes": "Agent-only entry evaluated by the RoboCasa team. Ran 20 episodes per task."
 }

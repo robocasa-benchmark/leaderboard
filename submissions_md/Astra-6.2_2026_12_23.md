@@ -10,5 +10,6 @@
 - Atomic-Seen success: 60.3
 - Composite-Seen success: 55.5
 - Composite-Unseen success: 61.1
-- Open Source: no
+- Code URL: [https://github.com/robocasa/robocasa/tree/agent-eval](https://github.com/robocasa/robocasa/tree/agent-eval)
+- Open Source: yes
 - Notes: Agent-only entry evaluated by the RoboCasa team. Ran 20 episodes per task.
