@@ -15,5 +15,6 @@
   "training_config": {
     "batch_size": 1024,
     "num_training_steps": 30000
-  }
+  },
+  "notes": "Self-reported results for HWM-0 alone, without an agent. This submission supersedes PR #53."
 }
