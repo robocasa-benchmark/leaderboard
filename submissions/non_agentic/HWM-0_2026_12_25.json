@@ -1,0 +1,20 @@
+{
+  "model_name": "HWM-0",
+  "submitter": "Horizon Robotics World Model Team",
+  "model_type": "WAM",
+  "date": "2026-12-25",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 82.0,
+  "composite_seen_success": 58.5,
+  "composite_unseen_success": 46.38,
+  "code_url": "https://github.com/HorizonRobotics/HWM/tree/hwm-robocasa365",
+  "commit_hash": "b7576f814d592e59eb694ba56f553021cfa7b67a",
+  "checkpoint_url": "https://huggingface.co/HorizonRobotics/HWM-0-Robocasa365/tree/f2cb60e91d777e7f11a0cccaebb388528420a791",
+  "paper_link": "https://arxiv.org/pdf/2612.24933",
+  "open_source": "yes",
+  "training_config": {
+    "batch_size": 1024,
+    "num_training_steps": 30000
+  },
+  "notes": "Self-reported results for HWM-0 alone, without an agent. This submission supersedes PR #53."
+}
