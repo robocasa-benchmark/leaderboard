@@ -7,7 +7,7 @@ from jsonschema import Draft202012Validator
 
 # Each leaderboard validates its own folder against its own schema.
 BOARDS = [
-    ("standard", "submissions/standard", "submission.schema.json"),
+    ("non_agentic", "submissions/non_agentic", "submission.schema.json"),
     ("agentic", "submissions/agentic", "agentic_submission.schema.json"),
 ]
 
@@ -20,10 +20,12 @@ def main():
         if not validate_board(repo_root / folder, repo_root / "schemas" / schema_name):
             has_errors = True
 
+    # Files at the top level or in the old "standard" folder are not on any board.
     stray = sorted((repo_root / "submissions").glob("*.json"))
+    stray += sorted((repo_root / "submissions" / "standard").glob("*.json"))
     for file_path in stray:
         has_errors = True
-        print(f"[FAIL] submissions/{file_path.name}: move it to submissions/standard/ or submissions/agentic/")
+        print(f"[FAIL] {file_path.relative_to(repo_root)}: move it to submissions/non_agentic/ or submissions/agentic/")
 
     if has_errors:
         sys.exit(1)

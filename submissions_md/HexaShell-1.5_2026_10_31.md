@@ -3,11 +3,13 @@
 - Model name: HexaShell
 - Submitter: HexaFuture
 - Model type: Agent
+- Agent model: GPT-6.2-Astra
+- Agent effort: xhigh
 - Date evaluated: 10/31/2026
 - RoboCasa version: 1.0.1
-- Atomic-Seen success: 91.1
-- Composite-Seen success: 85.0
-- Composite-Unseen success: 61.0
+- Atomic-Seen success: 84.4
+- Composite-Seen success: 70.0
+- Composite-Unseen success: 76.1
 - Code URL: [https://github.com/HexaFuture/HexaShell](https://github.com/HexaFuture/HexaShell)
 - Commit hash: 10e11ef3ee83258b157c23f688d64c139933a221
 - Paper link: [https://arxiv.org/abs/2610.23479](https://arxiv.org/abs/2610.23479)

@@ -2,7 +2,7 @@
 Generate Markdown summaries from submission JSON files.
 
 By default, reads:
-  submissions/standard/*.json and submissions/agentic/*.json
+  submissions/non_agentic/*.json and submissions/agentic/*.json
 and writes:
   submissions_md/<same-name>.md
 """
@@ -85,10 +85,12 @@ def _pr_url_from_git(filename: str) -> str | None:
     returns the PR URL. Returns None if it can't be determined (e.g. the file was
     committed directly to main, or git history isn't available).
 
-    Older submissions were added at `submissions/<filename>` before moving to
-    `submissions/standard/`, so both paths are searched; the oldest add wins.
+    Older submissions were added at `submissions/<filename>` or
+    `submissions/standard/<filename>` before moving to `submissions/non_agentic/`,
+    so every path is searched; the oldest add wins.
     """
     rel_paths = [
+        f"submissions/non_agentic/{filename}",
         f"submissions/standard/{filename}",
         f"submissions/agentic/{filename}",
         f"submissions/{filename}",
@@ -150,6 +152,8 @@ def render_submission_fields(
     else:
         _append_field(lines, "Submitter", submitter)
     _append_field(lines, "Model type", data.get("model_type"))
+    _append_field(lines, "Agent model", data.get("agent_model"))
+    _append_field(lines, "Agent effort", data.get("agent_effort"))
     if not _is_na(data.get("date")):
         _append_field(lines, "Date evaluated", _fmt_date_mmddyyyy(data.get("date")))
     _append_field(lines, "RoboCasa version", data.get("robocasa_version"))
@@ -230,7 +234,7 @@ def main() -> None:
         type=Path,
         nargs="+",
         default=[
-            Path(__file__).resolve().parents[1] / "submissions" / "standard",
+            Path(__file__).resolve().parents[1] / "submissions" / "non_agentic",
             Path(__file__).resolve().parents[1] / "submissions" / "agentic",
         ],
         help="Directories containing submission JSON files.",

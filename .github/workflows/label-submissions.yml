@@ -1,4 +1,4 @@
-# Labels submission PRs by folder: submissions/agentic/ -> "agentic", submissions/standard/ -> "standard".
+# Labels submission PRs by folder: submissions/agentic/ -> "agentic", submissions/non_agentic/ -> "non_agentic".
 name: Label submissions
 
 on:

@@ -1,5 +1,5 @@
 """
-Aggregate submissions/standard/*.json and submissions/agentic/*.json into Jekyll data for robocasa-web (leaderboard.html).
+Aggregate submissions/non_agentic/*.json and submissions/agentic/*.json into Jekyll data for robocasa-web (leaderboard.html).
 
 By default, if ../robocasa-web exists (sibling of this repo), writes:
   robocasa-web/_data/robocasa365_leaderboard.yml
@@ -76,7 +76,29 @@ def _real_value(value: Any) -> str | None:
     return text
 
 
-def _policy_match_key(policy: dict[str, Any]) -> tuple[str, str] | None:
+def _candidate_keys(policy: dict[str, Any]) -> list[tuple[str, str]]:
+    """Identity keys for a row, most specific first. "N/A" placeholders are skipped."""
+    keys = []
+    for field in ("checkpoint_url", "code_url", "name"):
+        value = _real_value(policy.get(field))
+        if value:
+            keys.append((field, value))
+    return keys
+
+
+def _shared_url_keys(policies: list[dict[str, Any]]) -> set[tuple[str, str]]:
+    """URL keys carried by more than one row, e.g. one harness run with two models."""
+    seen: dict[tuple[str, str], int] = {}
+    for policy in policies:
+        for key in _candidate_keys(policy):
+            if key[0] != "name":
+                seen[key] = seen.get(key, 0) + 1
+    return {key for key, count in seen.items() if count > 1}
+
+
+def _policy_match_key(
+    policy: dict[str, Any], shared: set[tuple[str, str]] = frozenset()
+) -> tuple[str, str] | None:
     """
     Match generated rows to existing rows by stable identity.
 
@@ -86,17 +108,12 @@ def _policy_match_key(policy: dict[str, Any]) -> tuple[str, str] | None:
       3) name (fallback for legacy rows)
 
     "N/A" placeholders are skipped: closed-source submissions share them, and a
-    shared key would merge two different models into one row.
+    shared key would merge two different models into one row. A real URL that
+    several rows share (`shared`) is skipped for the same reason.
     """
-    checkpoint_url = _real_value(policy.get("checkpoint_url"))
-    if checkpoint_url:
-        return ("checkpoint_url", checkpoint_url)
-    code_url = _real_value(policy.get("code_url"))
-    if code_url:
-        return ("code_url", code_url)
-    name = _real_value(policy.get("name"))
-    if name:
-        return ("name", name)
+    for key in _candidate_keys(policy):
+        if key not in shared:
+            return key
     return None
 
 
@@ -114,7 +131,8 @@ def _merge_existing_fields(
     preserve_existing_keys = {"name", "short_name", "color"}
 
     for key, value in existing.items():
-        if key == "family":
+        # type comes from the submission folder, never from a stale site row.
+        if key in ("family", "type"):
             continue
         if key not in merged:
             merged[key] = value
@@ -172,6 +190,10 @@ def _policy_row(data: dict, rank: int) -> dict:
         row["type"] = "agentic"
         model_type = data.get("model_type")
         row["model_type"] = f"Agent + {model_type}" if model_type and model_type not in ("Agent", "Other") else "Agent"
+        # The model driving the agent (e.g. the planner LLM) and its reasoning effort.
+        for src, dst in (("agent_model", "agent"), ("agent_effort", "agent_effort")):
+            if _real_value(data.get(src)):
+                row[dst] = data[src]
     if submitter:
         row["submitter"] = submitter
     if data.get("submitter_url"):
@@ -305,18 +327,12 @@ def main() -> None:
     )
     args = parser.parse_args()
     out_path = args.output or _default_output_path(repo_root)
-    existing_policies = _load_existing_policies(out_path)
-    existing_by_key: dict[tuple[str, str], dict[str, Any]] = {}
-    for policy in existing_policies:
-        if isinstance(policy, dict):
-            key = _policy_match_key(policy)
-            if key is not None:
-                existing_by_key[key] = policy
+    existing_policies = [p for p in _load_existing_policies(out_path) if isinstance(p, dict)]
 
     rows: list[dict] = []
 
     # Both submission types are ranked together on one leaderboard.
-    for submission_type in ("standard", "agentic"):
+    for submission_type in ("non_agentic", "agentic"):
         for file_path in sorted((repo_root / "submissions" / submission_type).glob("*.json")):
             data = json.loads(file_path.read_text(encoding="utf-8"))
             data["_submission_filename"] = file_path.name
@@ -333,9 +349,17 @@ def main() -> None:
     rows.sort(key=_sort_key, reverse=True)
 
     generated_policies = [_policy_row(data, rank) for rank, data in enumerate(rows, start=1)]
+
+    shared = _shared_url_keys(existing_policies) | _shared_url_keys(generated_policies)
+    existing_by_key: dict[tuple[str, str], dict[str, Any]] = {}
+    for policy in existing_policies:
+        key = _policy_match_key(policy, shared)
+        if key is not None:
+            existing_by_key[key] = policy
+
     policies: list[dict] = []
     for policy in generated_policies:
-        key = _policy_match_key(policy)
+        key = _policy_match_key(policy, shared)
         existing = existing_by_key.get(key) if key is not None else None
         if existing is not None:
             policies.append(_merge_existing_fields(policy, existing))

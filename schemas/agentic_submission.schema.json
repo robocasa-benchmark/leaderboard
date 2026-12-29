@@ -74,6 +74,14 @@
             "type": "string",
             "minLength": 1
         },
+        "agent_model": {
+            "type": "string",
+            "minLength": 1
+        },
+        "agent_effort": {
+            "type": "string",
+            "minLength": 1
+        },
         "code_url": {
             "type": "string",
             "minLength": 1
