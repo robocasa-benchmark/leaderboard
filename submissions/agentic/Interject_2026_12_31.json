@@ -1,0 +1,20 @@
+{
+  "model_name": "Interject",
+  "submitter": "Interject team",
+  "submitter_url": "https://modaxiansheng.github.io/Interject-Project/",
+  "model_type": "VLA",
+  "date": "2026-12-31",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 81.333333,
+  "composite_seen_success": 58.625,
+  "composite_unseen_success": 32.75,
+  "base_policy": "Xiaomi-Robotics-1-RoboCasa365",
+  "agent_model": "Qwen3.5-4B",
+  "agent_effort": "Greedy, thinking off, up to 3 paired checks",
+  "code_url": "https://github.com/modaxiansheng/Interject",
+  "commit_hash": "8b91219a312e0acbfc1c7554188fcf5d11681575",
+  "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365",
+  "paper_link": "https://arxiv.org/abs/2612.48327",
+  "open_source": "yes",
+  "notes": "Xiaomi-Robotics-1-RoboCasa365 (Apache-2.0) with local Qwen3.5-4B. Frozen, no additional training, no cross-episode memory or private API. A motion and gripper monitor triggers order-balanced visual checks and at most one retry within the original horizon. Earlier research included target and composite-unseen tasks, and the same start identifiers occurred in the stall-rule study. This separate harness uses no prior outcomes or task-specific recovery rules. Practice used the 34 seen tasks only. New trajectories for all 2,500 starts, including one near-uniform image warning, gave 1,463 successes. See leaderboard/reports/robocasa365.md for scope and diagnostics. Run RC_CAMERA_REVIEW=single-uniform bash leaderboard/robocasa365/run.sh from the pinned repository root."
+}
