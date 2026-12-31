@@ -1,0 +1,20 @@
+{
+  "model_name": "EgoCraft",
+  "submitter": "EgoCraft team",
+  "model_type": "VLA",
+  "date": "2026-12-30",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 81.444444,
+  "composite_seen_success": 58.875,
+  "composite_unseen_success": 32.5,
+  "code_url": "https://github.com/AgibotTech/EgoCraft",
+  "commit_hash": "fd4f6129cb6d040526756ee8ca82e115dc6f6da3",
+  "checkpoint_url": "https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT",
+  "paper_link": "https://arxiv.org/abs/2612.29351",
+  "open_source": "yes",
+  "training_config": {
+    "batch_size": 128,
+    "num_training_steps": 150000
+  },
+  "notes": "The model is initialized from the pretrained checkpoint at https://huggingface.co/agibot-world/EgoCraft-4B-Base. It is fine-tuned for 150,000 steps with a global batch size of 128, updating all parameters in both the VLM and action head. The visual input consists of four frames from each of three cameras, sampled at offsets [-6, -4, -2, 0]. The RoboCasa365 pretraining demonstrations are re-rendered with the RoboCasa simulator at 512 x 512 pixels, and the images are resized to 448 x 448 pixels during training. At inference time, the model predicts action chunks of 30 steps and executes the first 15 steps before replanning. Base velocities are zeroed in manipulation mode."
+}
