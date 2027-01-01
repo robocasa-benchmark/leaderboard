@@ -37,7 +37,7 @@ To add your results, export a JSON file in the format for your submission type (
 ## Non-Agentic submissions
 
 > [!NOTE]
-> For models that cannot be released open-source (`"open_source": "no"`), you must grant the RoboCasa team private access to your model checkpoint and evaluation code so we can verify results on our benchmark. You can give private access to your model checkpoint on Hugging Face and evaluation code on GitHub by granting access to @sepnasiriany. We will only accept closed source models for legitimate proprietary reasons and we expect your model to eventually be open sourced.
+> For models that cannot be released open-source (`"open_source": "no"`), you must grant the RoboCasa team private access to your model checkpoint and evaluation code so we can verify results on our benchmark. You can give private access to your model checkpoint and evaluation code by granting access on GitHub to [robocasa-org](https://github.com/robocasa-org) and on Hugging Face to [robocasa-org](https://huggingface.co/robocasa-org). We will only accept closed source models for legitimate proprietary reasons and we expect your model to eventually be open sourced.
 
 ### Submission requirements
 
@@ -92,7 +92,7 @@ Agentic submissions go in `submissions/agentic/`. Please start the PR title with
 2. **Best agent-only:** An agent-only submission must beat the highest Overall score among listed agent-only entries that use the same agent model (e.g. a new GPT-6.2-Astra entry must beat the best listed GPT-6.2-Astra entry). This does not apply to hybrid entries.
 3. **Training data:** For hybrid submissions, unaltered `pretrain_human300` is the only RoboCasa data the low-level policy may train on (the same rule as non-agentic submissions). This applies to every trained component, including the base policy, planner, and any other learned modules. The agent may practice in the simulator on the seen tasks in `pretrain_human300`, but it cannot use target data, and nothing may be developed on or written specifically for the 16 composite unseen tasks.
 4. **Scope:** The agent may use only the observations a policy gets, with no privileged simulator state and no ground-truth success signal during an episode. Any memory carried across episodes must be disclosed.
-5. **Reproducibility:** Share the harness and evaluation repo, with pinned dependencies and a one-prompt setup. If the planner uses a closed API, give us the provider, model ID, settings, and a test key with enough quota for one full eval. If the code or checkpoints are closed source, grant access on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
+5. **Reproducibility:** Share the harness and evaluation repo, with pinned dependencies and a one-prompt setup. If the planner uses a closed API, give us the provider, model ID, settings, and a test key with enough quota for one full eval. If the code or checkpoints are closed source, grant access on GitHub to [robocasa-org](https://github.com/robocasa-org) and on Hugging Face to [robocasa-org](https://huggingface.co/robocasa-org).
 6. **Paper:** An arXiv link is required so others can see your methodology and how the results were obtained.
 
 ### Submission template
@@ -136,7 +136,7 @@ Everything in the pull request is public. Never put API keys or other credential
 
 - A link to your PR.
 - Your API key for any closed-API planner, with enough quota for one full eval.
-- For closed-source code or checkpoints, confirmation that access was granted on GitHub to [@Abhiram824](https://github.com/Abhiram824) and on Hugging Face to [Abhi03](https://huggingface.co/Abhi03).
+- For closed-source code or checkpoints, confirmation that access was granted on GitHub to [robocasa-org](https://github.com/robocasa-org) and on Hugging Face to [robocasa-org](https://huggingface.co/robocasa-org).
 
 ## Model icon
 
