@@ -1,0 +1,19 @@
+{
+  "model_name": "VLMotion",
+  "submitter": "VLMotion Team",
+  "model_type": "Agent",
+  "date": "2026-12-29",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 100,
+  "composite_seen_success": 96.25,
+  "composite_unseen_success": 97.5,
+  "base_policy": "N/A",
+  "agent_model": "GPT-6.3-Astra",
+  "agent_effort": "xhigh",
+  "code_url": "https://github.com/lyccyl1/VLMotion",
+  "commit_hash": "138da5fa5a455475794091d209752d2257dc96fc",
+  "checkpoint_url": "N/A",
+  "paper_link": "https://arxiv.org/abs/2612.44968",
+  "open_source": "no",
+  "notes": "VLMotion lifts visual landmarks into 3D and projects waypoints back onto both camera views so the controller can inspect and refine its motions. OpenAI gpt-6.3-astra runs with xhigh reasoning through an OpenAI-compatible endpoint. The agent uses HexaShell (Apache-2.0) with frozen skill notes for seen tasks. On unseen tasks, it plans online from RGB views and the instruction without offline task memory. FoundationStereo ViT-L estimates depth from RGB and SAM 3 segments objects. The author-reported score combines updated seen results with an independent online evaluation of unseen tasks. The seen evaluation counted the first valid attempt per task and seed after retrying excluded attempts, including wall-clock timeouts. The unseen evaluation counted failed trials as failures. The linked repository documents the evaluation schedule and settings for verification."
+}
