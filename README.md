@@ -17,13 +17,13 @@ There are two submission types, evaluated on the same tasks and splits and ranke
 
 | Submission | What it ranks | Submission folder |
 |---|---|---|
-| **Non&#8209;agentic** | Policies you train | `submissions/non_agentic/` |
+| **Non&#8209;Agentic** | Policies you train | `submissions/non_agentic/` |
 | **Agentic** | A new model or a novel agentic harness built around a base policy | `submissions/agentic/` |
 
 To add your results, export a JSON file in the format for your submission type (below) and open a pull request that adds it to that type's submission folder. PRs are labeled `non_agentic` or `agentic` automatically based on the folder. Please give us up to 10 days to evaluate your model upon submission. After verification, results will be displayed on our main [website](https://robocasa.ai/leaderboard.html).
 
 ## Table of Contents
-- [Non-agentic submissions](#non-agentic-submissions)
+- [Non-Agentic submissions](#non-agentic-submissions)
 - [Agentic submissions](#agentic-submissions)
 - [Model icon](#model-icon)
 - [Questions](#questions)
@@ -34,7 +34,7 @@ To add your results, export a JSON file in the format for your submission type (
 > [!WARNING]
 > We reserve the right to modify or remove any submission if we later find that it did not follow the training or evaluation protocol.
 
-## Non-agentic submissions
+## Non-Agentic submissions
 
 > [!NOTE]
 > For models that cannot be released open-source (`"open_source": "no"`), you must grant the RoboCasa team private access to your model checkpoint and evaluation code so we can verify results on our benchmark. You can give private access to your model checkpoint on Hugging Face and evaluation code on GitHub by granting access to @sepnasiriany. We will only accept closed source models for legitimate proprietary reasons and we expect your model to eventually be open sourced.
