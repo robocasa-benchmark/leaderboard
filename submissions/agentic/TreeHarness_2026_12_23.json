@@ -1,0 +1,17 @@
+{
+  "model_name": "TreeHarness (DeepSeek-V4.1-Flash + frozen Xiaomi-Robotics-1)",
+  "submitter": "Xiaomi",
+  "model_type": "VLA",
+  "date": "2026-12-23",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 84.3,
+  "composite_seen_success": 62.8,
+  "composite_unseen_success": 37.8,
+  "base_policy": "Xiaomi-Robotics-1 (frozen)",
+  "code_url": "https://github.com/JfanLiu/TreeHarness",
+  "commit_hash": "00b2cd9c3aff690ac61f5a78eba1da51c872c477",
+  "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365",
+  "paper_link": "https://arxiv.org/abs/2612.34417",
+  "open_source": "no",
+  "notes": "Agentic system: DeepSeek (deepseek-v4.1-flash-1214) planner with frozen Xiaomi-Robotics-1-RoboCasa365 (Apache-2.0, unmodified weights) base policy; 1563/2500 successes (62.52% overall; 61.61% 3-split avg: atomic_seen 759/900, composite_seen 502/800, composite_unseen 302/800) on RoboCasa365 target50, pretrain split, official seeds, 2.0x task horizon. Uses hierarchical task-action tree decomposition with 3-view RGB-D grounding and proprioceptive recovery. Strictly single continuous episode (no restore), no cross-episode memory, no privileged simulator state or task-progress reads; native camera depth and terminal-only success feedback are used. Private review access granted to @Abhiram824 and @Abhi03."
+}
