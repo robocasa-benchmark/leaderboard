@@ -1,0 +1,19 @@
+{
+  "model_name": "MetaZeos",
+  "submitter": "Metacognition",
+  "model_type": "Agent",
+  "date": "2026-12-30",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 99.26,
+  "composite_seen_success": 95.83,
+  "composite_unseen_success": 96.67,
+  "base_policy": "None (no trained policy). A closed-API language model (gpt-6.3-astra) writes Python to control the robot.",
+  "agent_model": "GPT-6.3-Astra",
+  "agent_effort": "xhigh",
+  "code_url": "https://github.com/sxy-metac/MetaZeos",
+  "commit_hash": "88d77b450b010ee74065459b4dd461f0a5afc4ab",
+  "checkpoint_url": "N/A",
+  "paper_link": "N/A",
+  "open_source": "no",
+  "notes": "Paper coming soon; the arXiv link will be added to this entry. Novelty: a minimal agent harness. Instead of object detectors, segmentation, motion primitives or hand-written skills, the model gets only camera images, stereo depth, camera parameters, robot state, low-level control and an inverse-kinematics function, and it writes its own perception and control code in closed loop. Task-specific knowledge comes only from fixed notes that the model itself wrote from human demonstrations. Author-run results, pending official verification: RoboCasa 1.0.1, the 50 target tasks in pretraining kitchens (split pretrain), seeds 20-49, 30 episodes per task, each run once; 1,460/1,500 successes. Planner: OpenAI gpt-6.3-astra (closed), reasoning effort xhigh, run through Codex CLI with ChatGPT logins. Built on HexaShell 1.5.0 (Apache-2.0). No trained policy and no segmentation model. Observations: the instruction, RGB from the three robot cameras, depth computed from the left and right RGB images (classical stereo matching, no learned model, no rendered depth), camera intrinsics and poses read from the simulator, and robot proprioception including arm joint angles and torso height. No object poses, contacts or segmentation. Cross-episode memory: fixed text written before the evaluation, only from human demonstrations in pretrain_human300. The 34 seen tasks get a note of their own and a general note. The 16 composite unseen tasks are not among the 300 tasks, no note was written for them, and they get only the general note, which names no task. Nothing is written or carried over between evaluation episodes. An episode ends when RoboCasa's success check first holds, at the official horizon, or after 150 replies or 2 hours, and the model receives no request after that. The prompt tells the model that an episode that is still running has not been judged complete. Code: private repository for now, with read access granted to the RoboCasa team for verification; we plan to release it publicly. Full settings and text logs of all 1,500 episodes are in that repository."
+}
