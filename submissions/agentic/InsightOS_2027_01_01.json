@@ -1,0 +1,19 @@
+{
+  "model_name": "InsightOS",
+  "submitter": "Jushi Intelligence",
+  "model_type": "VLA",
+  "date": "2027-01-01",
+  "robocasa_version": "1.0.1",
+  "atomic_seen_success": 97.3,
+  "composite_seen_success": 94.4,
+  "composite_unseen_success": 89.4,
+  "base_policy": "Xiaomi-Robotics-1-RoboCasa365 (frozen)",
+  "agent_model": "GPT-6.3-Astra",
+  "agent_effort": "xhigh",
+  "code_url": "https://github.com/insightos-community/InsightOS-Semantic",
+  "commit_hash": "ecfc463a804dffdfe549359551a9fe8021f56ae9",
+  "checkpoint_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365/tree/3a6d0293bfa90759d34a7fc48c2c62413cd7bcf4",
+  "paper_link": "Coming soon",
+  "open_source": "no",
+  "notes": "We submit **InsightOS** to the RoboCasa365 Agentic leaderboard as an **Agent + VLA** system. Its Semantic Embodied Agent Package (SEAP) connects reusable manipulation knowledge, task constraints, and physical evidence throughout execution. The agent can call geometric controllers directly, compose closed-loop routines in a Python worker, or delegate a bounded subtask to a vision-language-action (VLA) policy.\n\n  For this evaluation, we use `gpt-6.3-astra` with `xhigh` reasoning as the main planner and the frozen [Xiaomi-Robotics-1-RoboCasa365](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-RoboCasa365/tree/3a6d0293bfa90759d34a7fc48c2c62413cd7bcf4) model (Apache-2.0) as the VLA policy. For segmentation and tracking, we use the original [Meta SAM 3](https://huggingface.co/facebook/sam3) checkpoint without RoboCasa fine-tuning.\n\n  The policy uses the instruction, three 512 × 512 RGB camera streams and robot proprioception. It estimates geometry from RGB using fixed calibration and robot kinematics. The policy does not consume renderer depth, simulator object poses, contact labels, rewards or success predicates.\n\n  **Experience** provides general manipulation skills and frozen notes generated from human demonstrations and autonomous practice. The harness drafted one note per task from two demonstrations in the unmodified `pretrain_human300` dataset. On the 34 seen tasks, the main planner may receive at most one note before planning. On all 16 Composite-Unseen tasks, note retrieval is disabled. Episode working memory is reset and evaluation does not update the library.\n\n  The evaluation plan covers all 50 target tasks in RoboCasa 1.0.1 pretraining kitchens, with 50 seeds per task (2,500 scheduled episodes). Each task uses its native control-step horizon."
+}
