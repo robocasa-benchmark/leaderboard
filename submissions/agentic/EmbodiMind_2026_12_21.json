@@ -5,12 +5,12 @@
   "date": "2026-12-21",
   "robocasa_version": "1.0.1",
   "atomic_seen_success": 98.33,
-  "composite_seen_success": 97.00,
-  "composite_unseen_success": 96.00,
+  "composite_seen_success": 97.29,
+  "composite_unseen_success": 96.46,
   "base_policy": "N/A",
   "code_url": "https://github.com/lin-zy23/EmbodiMind",
   "commit_hash": "25731008073b044c4e526416f1d25c9e5ce4bf5b",
   "paper_link": "https://arxiv.org/abs/2612.33875",
   "open_source": "no",
-  "notes": "OpenAI gpt-6.3-astra with max reasoning effort via Codex CLI 0.177.3. No dynamic cross-episode memory. Development was restricted to seen tasks in pretrain_human300. Local evaluation covers 2,500 scored episodes across 50 tasks with seeds 0–49."
+  "notes": "OpenAI gpt-6.3-astra with max reasoning effort via Codex CLI 0.177.3. No dynamic cross-episode memory. Development was restricted to seen tasks in pretrain_human300. Local evaluation covers 1,500 scored episodes across 50 tasks with seeds 20–49."
 }
